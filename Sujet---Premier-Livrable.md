@@ -24,21 +24,28 @@ Nous souhaitons nous centrer sur une zone plus précise de la problématique gé
 Plus précisément nous avons choisi de nous orienter sur les sous-questions suivantes :
 
 - Quelles sont les différentes possibilités en paramètre de haut niveau et les quel sont le plus utilisé ?
-Le but ici va être de déterminer des catégories de paramètre
-- Quelles sont les différentes techniques pour passer les paramètres de haut de niveau et qu'elles sont les impactes sur le déploiement ?
+
 - Est-ce que les langages/technologie ont un impacte sur l'utilisation des paramètres de haut niveau ?
   - Y a t-il des paramètres spécifiques à certain langages/technologie ?
   - nombre de paramètre
   - nature du paramètre (dans la commande d'éxécution, un fichier bash, un docker-compose, un dockerfile...)
 
 Méthodologie: 
-- Utiliser un crawler pour récupérer un ensemble conséquent de répo sur github comportant un DockerFile et étant écris dans un des langage recherchés
-    - Afin d'obtenir des résultats interessant à étudier nous pouvons filtrer les répo pour ne garder que ceux qui ont le plus grand nombre d'étoiles
+### 1er étape
+- Dans un premier temps nous allons effectué une recherche manuellement afin de déterminer un petit ensemble de projet intéressant a étudier (~ 2 ou 3). Nous avons décidé de nous concentrer sur une technologie afin de pouvoir en déterminer les pratiques pour celui-ci. 
+
+- Ensuite nous allons effectuer une analyse statistique pour déterminer les paramètres utilisés dans les DockerFiles/Docker-compose, comment sont utilisés les volumes, voir les variable d'environement utilisé a build time ou a run time et enfin observer les variables modifiés lors de commande instanciation.
+
+- Grâce aux informations que nous avons récupéré précédament nous allons développer un algorithm (script ou programme) capable obtenir automatiquement ses informations sur n'importe qu'elle autre projet de la même technologie.
+
+### 2ème étape
+- Dans un deuxième temps nous refaire l'étape 1 dans une autre technologie afin de pouvoir effectuer une comparaison.
+
+### 3ème étape
+- Et enfin nous voulons automatiser cela sur un ensemble de projet. Pour cela nous allons utiliser un crawler pour récupérer un ensemble de répository sur github comportant un DockerFile et utilisant les technologies que nous avons analyser.
+    - Afin d'obtenir des résultats intéressant à étudier nous pouvons filtrer les répo pour ne garder que ceux qui ont le plus grand nombre d'étoiles
     - nous pouvons aussi regarder l'API graphql de github pour récupérer l'URL des répos qui nous interessent
-- Une fois les répos obtenu, utiliser un algorithm (script ou programme) afin d'obtenir des informations plus précises sur la façon dont le DockerFile est écrits (Multi-stage/single-stage) et voir les différents paramêtre globaux définis (port-exposé, Variable d'environement définis, volumes) puis voir la méthode d'instanciation du conteneur (shell script, docker-compose) et observer les variables modifiés lors de l'instanciation
-- En plus, avec un parser nous pouvons obtenir les variables de haut niveau des Dockerfile les plus utilisées et réaliser des statistiques qui nous aident à mieux comprendre l'impact qu'elles ont dans les projets.
-- avec ces données nous devrions pouvoir être en mesure de comprendre comment le projet est impacté par les variables de haut niveau.
-    
+
 Article:
 Nous allons principalement nous aider de la documentation de docker. Celle-ci nous permettra d'analyser de toutes les possibiltés de configuration dans des dockerfiles ou des docker-composes. 
 
