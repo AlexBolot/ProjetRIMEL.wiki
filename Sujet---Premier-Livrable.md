@@ -32,14 +32,14 @@ Plus précisément nous avons choisi de nous orienter sur les sous-questions sui
 
 Méthodologie: 
 ### 1er étape
-- Dans un premier temps nous allons effectué une recherche manuellement afin de déterminer un petit ensemble de projet intéressant a étudier (~ 2 ou 3). Nous avons décidé de nous concentrer sur une technologie afin de pouvoir en déterminer les pratiques pour celui-ci. 
+- Dans un premier temps nous allons effectué une recherche manuellement afin de déterminer un petit ensemble de projet intéressant a étudier (~ 2 ou 3). Nous avons décidé de nous concentrer sur une technologie afin de pouvoir en déterminer les pratiques pour celle-ci. 
 
-- Ensuite nous allons effectuer une analyse statistique pour déterminer les paramètres utilisés dans les DockerFiles/Docker-compose, comment sont utilisés les volumes, voir les variable d'environement utilisé a build time ou a run time et enfin observer les variables modifiés lors de commande instanciation.
+- Ensuite nous allons effectuer une analyse statistique pour déterminer les paramètres utilisés dans les DockerFiles/Docker-compose, comment sont utilisés les volumes, voir les variable d'environement utilisé à la compilation ou à l’exécution et enfin observer les variables qui sont modifiés dans la commande d’exécution.
 
-- Grâce aux informations que nous avons récupéré précédament nous allons développer un algorithm (script ou programme) capable obtenir automatiquement ses informations sur n'importe qu'elle autre projet de la même technologie.
+- Grâce aux informations que nous avons récupéré précédemment nous allons développer un algorithme (script ou programme) capable obtenir automatiquement ses informations sur n'importe quelle autres projets de la même technologie.
 
 ### 2ème étape
-- Dans un deuxième temps nous refaire l'étape 1 dans une autre technologie afin de pouvoir effectuer une comparaison.
+- Dans un deuxième temps nous allons refaire la première étape en utilisant des projets développer dans une autre technologie afin de pouvoir effectuer une comparaison.
 
 ### 3ème étape
 - Et enfin nous voulons automatiser cela sur un ensemble de projet. Pour cela nous allons utiliser un crawler pour récupérer un ensemble de répository sur github comportant un DockerFile et utilisant les technologies que nous avons analyser.
