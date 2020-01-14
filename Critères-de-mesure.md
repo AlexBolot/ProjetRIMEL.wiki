@@ -11,3 +11,7 @@
    1. Clé SSH
    2. Secret 
 5. Paramètre target build
+
+---
+
+> Paramètres de mémoire, CPU, etc sont considérés bas niveau parcequ'ils ne changent pas le fonctionnement de l'application, juste sa vitesse d'exécution.
