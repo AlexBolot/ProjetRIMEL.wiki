@@ -41,6 +41,8 @@ Méthodologie:
     
 Article:
 Nous allons principalement nous aider de la documentation de docker. Celle-ci nous permettra d'analyser de toutes les possibiltés de configuration dans des dockerfiles ou des docker-composes. 
+
 https://docs.docker.com/engine/reference/run/
+
 https://docs.docker.com/compose/compose-file/ 
 
