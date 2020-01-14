@@ -7,16 +7,16 @@
 ## Parameter Haut niveau
 
 1. Variable d'environement
-   1. A Build Time (exemple : version à utilisé)	
-   2. A Run Time
+  - à la compilation (exemple : version à utilisé)	
+  - à l'exécution
 2. Paramètres réseaux
-   1. Port
-   2. Network
-   3. Link
+  - Port
+  - Network
+  - Link
 3. Volume
 4. Paramètre de sécurité/Authentification
-   1. Clé SSH
-   2. Secret 
-   3. permission en fonction : du context, des utilisateurs...
+  - Clé SSH
+  - Secret 
+  - permission en fonction : du context, des utilisateurs...
 5. Paramètre target build
 ---
