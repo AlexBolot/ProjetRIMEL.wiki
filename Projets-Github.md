@@ -5,5 +5,6 @@
 | [docker.github.io](https://github.com/docker/docker.github.io)   |  JavaScript  |
 | [serverless](https://github.com/serverless/serverless)           |  Javascript  |
 | [moby](https://github.com/moby/moby)                             |  Go          |
-| [traefik](https://github.com/containous/traefik)                 |  Go          | 
+| [traefik](https://github.com/containous/traefik)                 |  Go          |
+| [exemple-docker-go](https://github.com/fterrag/go-docker-example)|  Go          |
 | [mastodon](https://github.com/tootsuite/mastodon)                |  Ruby        |
