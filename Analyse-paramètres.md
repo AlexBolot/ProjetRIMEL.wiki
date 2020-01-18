@@ -1,0 +1,17 @@
+
+# GO
+### Dockerfile
+Nous avons triés les variables d'environnements d'un projet GO en deux grandes catégories :
+* pendant la compilation 
+Toutes les variables qui sont entre le premier et le dernier FROM du dockerfile.
+* pendant l'exécution
+Toutes les variables qui sont après le dernier FROM du dockerfile.
+
+* ENV Variable pour le système
+Elles sont utilisées par l'application en GO (Variable GO, secret , key)
+* ARG Variable pour docker
+permet aux développeur qui va compiler l'image de passer des paramètres dans ligne de commande. (exemple proxy, version...)
+
+### Ligne de commande
+* port (Paramètre réseau)
+* Paramètre de stockage (minio)
