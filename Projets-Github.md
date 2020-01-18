@@ -7,4 +7,6 @@
 | [moby](https://github.com/moby/moby)                             |  Go          |
 | [traefik](https://github.com/containous/traefik)                 |  Go          |
 | [exemple-docker-go](https://github.com/fterrag/go-docker-example)|  Go          |
+| [MINIO](https://github.com/minio/minio)                          |  GO          |
+| [gitea](https://github.com/go-gitea/gitea)                       |  GO          |
 | [mastodon](https://github.com/tootsuite/mastodon)                |  Ruby        |
