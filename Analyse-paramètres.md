@@ -1,5 +1,5 @@
-# JavaScript
-
+# NodeJS
+Dans les projets NodeJs nous allons toujours retrouvé un fichier package.json qui contiendra toutes les dépendances vers les bibliothèques de npm. De plus il contiendra obligatoirement le nom du package et la version du projet.
 # GO
 ### Dockerfile
 Nous avons triés les variables d'environnements d'un projet GO en deux grandes catégories :
