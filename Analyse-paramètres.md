@@ -2,7 +2,7 @@
 Dans chaque fichier Dockerfile il peut y avoir 1 ou plusieurs images intermédiaires servant à la compilation du programme hébergé et une (la dernière servant à définir l'environement d'exécution)
 
 # NodeJS
-Dans les projets NodeJs nous allons toujours retrouvé un fichier package.json qui contiendra toutes les dépendances vers les bibliothèques de npm. De plus il contiendra obligatoirement le nom du package et la version du projet.
+Dans les projets NodeJs nous allons toujours retrouver un fichier package.json qui contiendra toutes les dépendances vers les bibliothèques de npm. De plus il contiendra obligatoirement le nom du package et la version du projet.
 # GO
 ### Dockerfile
 Nous avons triés les variables d'environnements d'un projet GO en deux grandes catégories :
