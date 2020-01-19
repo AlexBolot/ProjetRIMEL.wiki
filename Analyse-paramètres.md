@@ -4,7 +4,11 @@ Dans chaque fichier Dockerfile il peut y avoir 1 ou plusieurs images intermédia
 # NodeJS
 Dans les projets NodeJs nous allons toujours retrouver un fichier package.json qui contiendra toutes les dépendances vers les bibliothèques de npm. De plus il contiendra obligatoirement le nom du package et la version du projet.
 ### Dockerfile
-### Ligne de commandes
+Normalement, dans le Dockerfile nous allons voir le port que nous allons exposer au daemon et, parfois, nous pourrions avoir aussi l'utilisateur 'node' qui permet lancer le conteneur comme un utilisateur sans privileges.
+
+### Ligne de commande
+Pour établir les variables d'environnement il faudra mettre l'option "-e NODE_ENV=production".
+
 + [Dockerizing a NodeJS web app](https://nodejs.org/de/docs/guides/nodejs-docker-webapp/)
 + [Des bonnes pratiques](https://github.com/nodejs/docker-node/blob/master/docs/BestPractices.md)
 
