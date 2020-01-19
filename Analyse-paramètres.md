@@ -3,8 +3,10 @@ Dans chaque fichier Dockerfile il peut y avoir 1 ou plusieurs images intermédia
 
 # NodeJS
 Dans les projets NodeJs nous allons toujours retrouver un fichier package.json qui contiendra toutes les dépendances vers les bibliothèques de npm. De plus il contiendra obligatoirement le nom du package et la version du projet.
-- [Dockerizing a NodeJS web app](https://nodejs.org/de/docs/guides/nodejs-docker-webapp/)
-- [Des bonnes pratiques](https://github.com/nodejs/docker-node/blob/master/docs/BestPractices.md)
+### Dockerfile
+### Ligne de commandes
++ [Dockerizing a NodeJS web app](https://nodejs.org/de/docs/guides/nodejs-docker-webapp/)
++ [Des bonnes pratiques](https://github.com/nodejs/docker-node/blob/master/docs/BestPractices.md)
 
 # GO
 ### Dockerfile
