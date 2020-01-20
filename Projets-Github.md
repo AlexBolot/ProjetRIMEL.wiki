@@ -13,6 +13,7 @@
 | [example-app-nodejs](https://github.com/contentful/the-example-app.nodejs)|  JavaScript  |
 
 Choix de Go : langage compilé, buildé avec Docker
+
 Choix de Javascript : langage interprété
 
 C'est intéressant d'avoir la différence entre les deux !
