@@ -25,7 +25,7 @@ Plus précisément nous avons choisi de nous orienter sur les sous-questions sui
 
 - Quelles sont les différentes possibilités en paramètre de haut niveau et les quel sont le plus utilisé ?
 
-- Est-ce que les langages/technologie ont un impacte sur l'utilisation des paramètres de haut niveau ?
+- Est-ce que les langages/technologies ont un impacte sur l'utilisation des paramètres de haut niveau ?
   - Y a t-il des paramètres spécifiques à certain langages/technologie ?
   - nombre de paramètre
   - nature du paramètre (dans la commande d'éxécution, un fichier bash, un docker-compose, un dockerfile...)
